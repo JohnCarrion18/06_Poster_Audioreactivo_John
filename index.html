@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Póster generativo MPC</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <title>Audio</title>
+</head>
+<body>
+ 
+  <main class="tarjeta">
+    <h1>🕹️JUEGA CON EL CIRCULO🕹️</h1>
+<h1>   <audio controls>
+
+    <source src="BTBT_ISNTRUMENTAL.mp4" type="audio/mpeg">
+
+  </audio> </h1>
+  <center>Hola que haces? que haces leyendo esto en vez de jugar con el CIRCULO🕹️</center>
+
+    <div id="barra-controles">
+      <button id="botonCambiarPaleta">Cambiar paleta</button>
+      <button id="botonLimpiar">Limpiar</button>
+      <button id="botonGuardar">Guardar PNG</button>
+      <button id="activarSonido">Activar micro</button>
+    </div>
+
+    <div id="contenedor-p5"></div>
+  </main>
+
+  <!-- p5 por CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.1/lib/p5.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.9/lib/addons/p5.sound.min.js"></script>
+ <script src="sketch.js"></script>
+</body>
+</html>
